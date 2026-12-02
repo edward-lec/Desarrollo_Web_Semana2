@@ -22,7 +22,7 @@ Live Server: extensión utilizada para visualizar los cambios en el navegador.
 
 Git y GitHub: herramientas utilizadas para el control de versiones y la publicación del código fuente.
 
-**4. Características del proyecto**
+4. Características del proyecto
 
 Nombre del emprendimiento: Urban Style Men.
 
