@@ -1,72 +1,82 @@
-Urban Style Men – Desarrollo Web
+# 👔 URBAN STYLE MEN
 
-1. Descripción del proyecto
+### 🛍️ Tienda virtual de ropa, calzado y accesorios masculinos
 
-Urban Style Men es un proyecto desarrollado como parte de la actividad de la Semana 2 de la asignatura Desarrollo de Aplicaciones Web.
 
-Consiste en la creación de una página web para un emprendimiento dedicado a la venta de ropa, calzado y accesorios de moda masculina. Su propósito es presentar el negocio, mostrar los productos que ofrece y proporcionar una primera experiencia en el desarrollo de páginas web utilizando HTML y CSS
+---
 
-2. Objetivo
+## 📌 1. Descripción del proyecto
 
-Aplicar los conocimientos básicos de desarrollo web mediante la instalación y configuración de Visual Studio Code, la creación de un documento HTML y la visualización de una página web en un navegador.
+**Urban Style Men** es un proyecto web desarrollado como parte de la actividad de la Semana 2 de la asignatura **Desarrollo de Aplicaciones Web**.
 
-3. Tecnologías utilizadas
+Consiste en la creación de una página web para un emprendimiento dedicado a la venta de ropa, calzado y accesorios de moda masculina.
 
-HTML5: estructura y contenido de la página web.
+El proyecto tiene como finalidad presentar el emprendimiento, describir los productos que ofrece y aplicar los conocimientos básicos de creación de páginas web mediante HTML y CSS.
 
-CSS3: diseño, colores, estilos y presentación visual.
+## 🎯 2. Objetivo
 
-Visual Studio Code: editor utilizado para escribir y modificar el código.
+Desarrollar una primera página web utilizando herramientas de desarrollo web, mediante la instalación y configuración de Visual Studio Code, la creación de un documento HTML, la aplicación de estilos CSS y la publicación del código fuente en un repositorio de GitHub.
 
-Live Server: extensión utilizada para visualizar los cambios en el navegador.
+## 💻 3. Tecnologías y herramientas utilizadas
 
-Git y GitHub: herramientas utilizadas para el control de versiones y la publicación del código fuente.
+| Herramienta           | Descripción                                                    |
+| --------------------- | -------------------------------------------------------------- |
+| 🌐 HTML5              | Estructura y contenido de la página web.                       |
+| 🎨 CSS3               | Diseño, colores y presentación visual.                         |
+| 💻 Visual Studio Code | Editor utilizado para desarrollar el código.                   |
+| 🔴 Live Server        | Extensión utilizada para visualizar la página en el navegador. |
+| 🐙 Git                | Herramienta de control de versiones.                           |
+| ☁️ GitHub             | Plataforma utilizada para alojar el repositorio del proyecto.  |
 
-4. Características del proyecto
+## ✨ 4. Características del proyecto
 
-Nombre del emprendimiento: Urban Style Men
+El proyecto Urban Style Men cuenta con las siguientes características:
 
-Título principal mediante la etiqueta <h1>
+- 👔 Nombre principal del emprendimiento.
+- 📝 Encabezados HTML mediante las etiquetas `<h1>`, `<h2>` y `<h3>`.
+- 🖼️ Imagen personalizada como fondo de la página.
+- 🎨 Diseño visual mediante estilos CSS.
+- 🌑 Contenedor con fondo negro semitransparente.
+- 👕 Descripción del emprendimiento.
+- 👟 Sección de productos disponibles.
+- 📱 Configuración para adaptarse al tamaño de pantalla.
 
-Subtítulo descriptivo mediante la etiqueta <h2>
+## 📁 5. Estructura de archivos
 
-Identificación del estudiante mediante la etiqueta <h3>
+El proyecto está organizado de la siguiente manera:
 
-Imagen personalizada como fondo de la página
+```text
+Desarrollo_Web_Semana2/
+│
+├── 📄 index.html
+├── 🖼️ fondo.jfif
+└── 📘 README.md
+```
 
-Contenedor con fondo semitransparente
+**Descripción de los archivos:**
 
-Descripción del emprendimiento
+- `index.html`: contiene la estructura HTML y los estilos CSS de la página.
+- `fondo.jfif`: imagen utilizada como fondo del emprendimiento.
+- `README.md`: documento que describe el proyecto y sus características.
 
-Sección dedicada a los productos disponibles
+## 🚀 6. Visualización del proyecto
 
-Diseño visual personalizado con CSS
+Para ejecutar la página web en un navegador, se deben realizar los siguientes pasos:
 
-5. Archivos del proyecto
+1. Descargar o clonar el repositorio de GitHub.
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Verificar que los archivos `index.html` y `fondo.jfif` estén en la misma carpeta.
+4. Abrir el archivo `index.html` utilizando la extensión Live Server.
+5. Visualizar la página web en el navegador.
 
-index.html: contiene la estructura HTML y los estilos CSS de la página.
+## 👨‍💻 7. Autor
 
-fondo.jfif: imagen utilizada como fondo del sitio web.
+**Leiber Correa Bravo**
 
-6. Visualización del proyecto
+🎓 **Asignatura:** Desarrollo de Aplicaciones Web.
 
-Para visualizar la página web localmente:
+📚 **Actividad:** Semana 2 – Instalación, configuración y primera página web con HTML y GitHub.
 
-Descargar o clonar el repositorio.
 
-Abrir la carpeta del proyecto en Visual Studio Code.
 
-Comprobar que los archivos index.html y fondo.jfif estén en la misma carpeta.
-
-Abrir el archivo index.html con Live Server.
-
-Visualizar la página en el navegador.
-
-7. Autor
-
-Leiber Correa Bravo
-
-Asignatura: Desarrollo de Aplicaciones Web.
-
-Actividad: Semana 2 – Instalación, configuración y primera página web con HTML y GitHub.
 
