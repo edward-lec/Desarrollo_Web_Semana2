@@ -24,23 +24,23 @@ Git y GitHub: herramientas utilizadas para el control de versiones y la publicac
 
 4. Características del proyecto
 
-Nombre del emprendimiento: Urban Style Men.
+Nombre del emprendimiento: Urban Style Men
 
-Título principal mediante la etiqueta <h1>.
+Título principal mediante la etiqueta <h1>
 
-Subtítulo descriptivo mediante la etiqueta <h2>.
+Subtítulo descriptivo mediante la etiqueta <h2>
 
-Identificación del estudiante mediante la etiqueta <h3>.
+Identificación del estudiante mediante la etiqueta <h3>
 
-Imagen personalizada como fondo de la página.
+Imagen personalizada como fondo de la página
 
-Contenedor con fondo semitransparente.
+Contenedor con fondo semitransparente
 
-Descripción del emprendimiento.
+Descripción del emprendimiento
 
-Sección dedicada a los productos disponibles.
+Sección dedicada a los productos disponibles
 
-Diseño visual personalizado con CSS.
+Diseño visual personalizado con CSS
 
 5. Archivos del proyecto
 
