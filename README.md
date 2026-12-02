@@ -38,8 +38,6 @@ El proyecto Urban Style Men cuenta con las siguientes características:
 - 🎨 Diseño visual mediante estilos CSS.
 - 🌑 Contenedor con fondo negro semitransparente.
 - 👕 Descripción del emprendimiento.
-- 👟 Sección de productos disponibles.
-- 📱 Configuración para adaptarse al tamaño de pantalla.
 
 ## 📁 5. Estructura de archivos
 
