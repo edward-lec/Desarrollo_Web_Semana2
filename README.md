@@ -4,7 +4,7 @@ Urban Style Men – Desarrollo Web
 
 Urban Style Men es un proyecto desarrollado como parte de la actividad de la Semana 2 de la asignatura Desarrollo de Aplicaciones Web.
 
-Consiste en la creación de una página web para un emprendimiento dedicado a la venta de ropa, calzado y accesorios de moda masculina. Su propósito es presentar el negocio, mostrar los productos que ofrece y proporcionar una primera experiencia en el desarrollo de páginas web utilizando HTML y CSS.
+Consiste en la creación de una página web para un emprendimiento dedicado a la venta de ropa, calzado y accesorios de moda masculina. Su propósito es presentar el negocio, mostrar los productos que ofrece y proporcionar una primera experiencia en el desarrollo de páginas web utilizando HTML y CSS
 
 2. Objetivo
 
